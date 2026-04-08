@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pratik Panwar — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ========== NAV ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">PP<span class="dot">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#achievements">Achievements</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="home">
+    <div class="hero-bg-text">PORTFOLIO</div>
+    <div class="hero-content">
+      <p class="hero-tag animate-up">— Hello, I'm</p>
+      <h1 class="hero-name animate-up">Pratik<br /><span>Panwar</span></h1>
+      <p class="hero-sub animate-up">
+        Web Developer &amp; passionate about building
+        clean, user-friendly interfaces.
+      </p>
+      <div class="hero-btns animate-up">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-label">01 — About</div>
+      <h2 class="section-title">Who I Am</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I'm a pre-final year undergraduate at IIT Madras from the Biotechnology
+            department, with a growing interest in software development. Over time,
+            I have developed a strong inclination towards tech and am actively
+            exploring web development and modern tools to build real-world
+            applications.
+          </p>
+          <p>
+            I have a solid foundation in C++ and Data Structures & Algorithms, and I
+            consistently practice competitive programming to improve my problem-
+            solving and analytical skills.
+          </p>
+          <a href="#" class="btn btn-primary" id="resume-btn">Download Resume</a>
+        </div>
+        <div class="about-card">
+          <div class="about-stat"><span class="stat-num">10+</span><span class="stat-label">Projects Built</span></div>
+          <div class="about-stat"><span class="stat-num">3+</span><span class="stat-label">Technologies</span></div>
+          <div class="about-stat"><span class="stat-num">∞</span><span class="stat-label">Curiosity</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section class="section section-dark" id="skills">
+    <div class="container">
+      <div class="section-label">02 — Skills</div>
+      <h2 class="section-title">What I Know</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-icon">🌐</div>
+          <h3>Frontend</h3>
+          <ul>
+            <li>C++</li>
+            <li>Python</li>
+            <li>JavaScript</li>
+            <li>React.js</li>
+            <li>HTML & CSS</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">⚙️</div>
+          <h3>Tools</h3>
+          <ul>
+            <li>Git & GitHub</li>
+            <li>VS Code</li>
+            <li>Google Colab</li>
+            <li>Excel</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">📚</div>
+          <h3>Learning</h3>
+          <ul>
+            <li>Node.js</li>
+            <li>REST APIs</li>
+            <li>Data Structures</li>
+            <li>System Design</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-label">03 — Projects</div>
+      <h2 class="section-title">What I've Built</h2>
+      <div class="projects-grid">
+
+        <!-- PROJECT 1: Portfolio itself -->
+        <div class="project-card featured">
+          <div class="project-tag">Self Project</div>
+          <h3>Portfolio Website</h3>
+          <p>
+            A multi-section personal portfolio built with HTML, CSS, and
+            JavaScript. Features smooth scrolling, section navigation,
+            animations, and full responsiveness. Deployed on GitHub Pages.
+          </p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+          <div class="project-links">
+            <a href="#" target="_blank" class="btn btn-sm">Live Demo ↗</a>
+            <a href="https://github.com/yourusername/portfolio" target="_blank" class="btn btn-sm btn-ghost">GitHub ↗</a>
+          </div>
+        </div>
+
+        <!-- PROJECT 2 -->
+        <div class="project-card">
+          <div class="project-tag">Self Project</div>
+          <h3>TaskFlow — Task Manager</h3>
+          <p>
+            Developed a task management web application using React with features to add,
+            complete, and delete tasks. Implemented local storage for persistent data and
+            built a clean, responsive UI using Tailwind CSS.
+          </p>
+          <div class="project-tech">
+            <span>React</span><span>JavaScript</span><span>CSS</span>
+          </div>
+          <div class="project-links">
+            <a href="#" target="_blank" class="btn btn-sm">Live Demo ↗</a>
+            <a href="#" target="_blank" class="btn btn-sm btn-ghost">GitHub ↗</a>
+          </div>
+        </div>
+
+        <!-- PROJECT 3 -->
+        <div class="project-card">
+          <div class="project-tag">Self Project</div>
+          <h3>Algorithm Visualizer</h3>
+          <p>
+            Built an interactive visualization tool for sorting algorithms like Bubble Sort
+            and Insertion Sort using React. Enabled dynamic control over speed and array size
+            to improve understanding of algorithm behavior.
+          </p>
+          <div class="project-tech">
+            <span>React</span><span>JavaScript</span>
+          </div>
+          <div class="project-links">
+            <a href="#" target="_blank" class="btn btn-sm">Live Demo ↗</a>
+            <a href="#" target="_blank" class="btn btn-sm btn-ghost">GitHub ↗</a>
+          </div>
+        </div>
+
+        <!-- PROJECT 4 -->
+        <div class="project-card">
+          <div class="project-tag">Self Project</div>
+          <h3>WeatherNow</h3>
+          <p>
+            Developed a weather application using OpenWeatherMap API to fetch real-time
+            weather data for different cities. Implemented input validation, API error
+            handling, and responsive UI using HTML, CSS, and JavaScript.
+          </p>
+          <div class="project-tech">
+            <span>JavaScript</span><span>API</span><span>HTML</span><span>CSS</span>
+          </div>
+          <div class="project-links">
+            <a href="#" target="_blank" class="btn btn-sm">Live Demo ↗</a>
+            <a href="#" target="_blank" class="btn btn-sm btn-ghost">GitHub ↗</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ACHIEVEMENTS ========== -->
+<section class="section section-dark" id="achievements">
+  <div class="container">
+    <div class="section-label">04 — Achievements</div>
+    <h2 class="section-title">Milestones</h2>
+
+    <div class="achievements-list">
+
+      <!-- Codeforces -->
+      <div class="achievement-item">
+        <div class="achievement-year">2025</div>
+        <div class="achievement-body">
+          <h3>Codeforces Rating — 1054</h3>
+          <p>
+            Demonstrated strong problem-solving and algorithmic thinking through
+            consistent participation in competitive programming contests.
+          </p>
+        </div>
+      </div>
+
+      <!-- ICPC -->
+      <div class="achievement-item">
+        <div class="achievement-year">2025</div>
+        <div class="achievement-body">
+          <h3>ICPC Online Winter Challenge Rank 488</h3>
+          <p>
+            Ranked among the top participants out of 36,000+ contestants,
+            showcasing strong coding and analytical skills.
+          </p>
+        </div>
+      </div>
+
+      <!-- JEE -->
+      <div class="achievement-item">
+        <div class="achievement-year">2022</div>
+        <div class="achievement-body">
+          <h3>JEE Advanced & JEE Main Performance</h3>
+          <p>
+            Secured a position in the top 6% in JEE Advanced and top 2% in
+            JEE Main among over 1 million candidates.
+          </p>
+        </div>
+      </div>
+
+      <!-- NTSE -->
+      <div class="achievement-item">
+        <div class="achievement-year">2020</div>
+        <div class="achievement-body">
+          <h3>NTSE Stage 1 Qualified</h3>
+          <p>
+            Achieved State Rank 247 (top ~0.9%) with 99% score in the Mental
+            Ability Test.
+          </p>
+        </div>
+      </div>
+
+      <!-- Leadership -->
+      <div class="achievement-item">
+        <div class="achievement-year">2024–25</div>
+        <div class="achievement-body">
+          <h3>Strategist — Alumni Relations Cell, IIT Madras</h3>
+          <p>
+            Led large-scale alumni events (200+ alumni, 1000+ students) and
+            managed budgets exceeding ₹10 lakh, driving impactful engagement
+            initiatives.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-label">05 — Contact</div>
+      <h2 class="section-title">Let's Talk</h2>
+      <p class="contact-sub">
+        I'm open to internship opportunities, collaborations, or just a good
+        chat about tech. Drop me a message!
+      </p>
+      <div class="contact-grid">
+        <div class="contact-links">
+          <a href="mailto:pratikpanwar464@gmail.com" class="contact-item">
+            <span class="contact-icon">✉</span>
+            <span>pratikpanwar464@gmail.com</span>
+          </a>
+          <a href="https://www.linkedin.com/in/pratik-panwar-850515255/" target="_blank" class="contact-item">
+            <span class="contact-icon">in</span>
+            <span>linkedin.com/in/yourprofile</span>
+          </a>
+          <a href="https://github.com/Pratik464iitm" target="_blank" class="contact-item">
+            <span class="contact-icon">gh</span>
+            <span>github.com/yourusername</span>
+          </a>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Your Email" required />
+          <textarea rows="4" placeholder="Your Message" required></textarea>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p class="form-note" id="form-note"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <p>Designed &amp; Built by <strong>Pratik Panwar</strong> · <span id="year"></span></p>
+    <p class="footer-sub">Deployed on GitHub Pages</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
